@@ -10,7 +10,7 @@ There are a few configuration values that you can modify:
 
 `leafSpawnRate`: modifies the amount of leaves that are spawning
 
-`coniferLeafSpawnRate`: modifier the amount of leaves are spawning from conifer trees (see Datapacks for more info)
+`coniferLeafSpawnRate`: modifier the amount of leaves are spawning from conifer trees (see [Datapacks](https://github.com/Cheaterpaul/fallingleaves/wiki#datapacks) for more info)
 
 `dropFromPlayerPlacedBlocks`: weather player placed blocks should drop leaves too
 
