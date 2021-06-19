@@ -16,6 +16,10 @@ There are a few configuration values that you can modify:
 
 `minimumFreeSpaceBelow`: how much room below the leaves block is needed for the leaves to spawn
 
+`disableWind`: disable wind effects for the leaf particle
+
+`windlessDimension`: a list of all dimension types where there should be no wind
+
 # Datapacks
 Since the mod cannot figure out which leaves blocks are conifer leaves by itself we rely on datapacks to tell the mod this. Additionally you can modify the leaf spawnrate for each leaves block in comparison to other blocks.
 
